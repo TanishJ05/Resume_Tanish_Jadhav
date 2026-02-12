@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanish Sandeep Jadhav | Resume</title>
+
+<style>
+
+/* ===================================== */
+/* ROOT THEME SYSTEM */
+/* ===================================== */
+
+:root {
+    --primary: #1A73E8;
+    --primary-dark: #0d47a1;
+    --text-main: #2c2c2c;
+    --text-light: #555;
+    --bg-gradient: linear-gradient(135deg, #eef2f3, #ffffff);
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --border-radius: 16px;
+}
+
+/* ===================================== */
+/* GLOBAL STYLES */
+/* ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg-gradient);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 40px 20px;
+    animation: fadeIn 1s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===================================== */
+/* MAIN CARD CONTAINER */
+/* ===================================== */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-soft);
+    padding: 40px;
+    transition: 0.4s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* ===================================== */
+/* HEADER */
+/* ===================================== */
+
+.header h1 {
+    font-size: 34px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+.header h1:hover {
+    color: var(--primary);
+}
+
+.contact {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.contact a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: 500;
+    position: relative;
+}
+
+.contact a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: var(--primary);
+    left: 0;
+    bottom: -3px;
+    transition: 0.3s ease;
+}
+
+.contact a:hover::after {
+    width: 100%;
+}
+
+/* Divider */
+.divider {
+    margin: 25px 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--primary), transparent);
+}
+
+/* ===================================== */
+/* SECTION STYLING */
+/* ===================================== */
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    background: var(--primary);
+    display: block;
+    margin-top: 5px;
+    transition: 0.3s ease;
+}
+
+.section-title:hover::after {
+    width: 100px;
+}
+
+/* ===================================== */
+/* TEXT & LIST */
+/* ===================================== */
+
+p {
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+    transition: 0.3s ease;
+}
+
+li:hover {
+    transform: translateX(6px);
+    color: var(--primary);
+}
+
+/* ===================================== */
+/* PROJECT LINKS */
+/* ===================================== */
+
+.project-title a {
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--text-main);
+    transition: 0.3s ease;
+}
+
+.project-title a:hover {
+    color: var(--primary);
+    letter-spacing: 0.5px;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 25px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+}
+
+/* ===================================== */
+/* PRINT VERSION */
+/* ===================================== */
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        backdrop-filter: none;
+        padding: 20px;
+    }
+
+    li:hover {
+        transform: none;
+        color: black;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>TANISH SANDEEP JADHAV</h1>
+    <div class="contact">
+        <a href="mailto:tanishj0522@gmail.com">tanishj0522@gmail.com</a> |
+        +91 9028513497 |
+        Pune, Maharashtra <br>
+        <a href="https://github.com/TanishJ05" target="_blank">GitHub</a> |
+        <a href="https://www.linkedin.com/in/tanish-jadhav-b26a64387/" target="_blank">LinkedIn</a>
+    </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+    <div class="section-title">SUMMARY</div>
+    <p>
+        Artificial Intelligence & Data Science undergraduate with hands-on experience in data analysis, machine learning fundamentals, and statistical reasoning. Skilled in Python, SQL, NumPy, Pandas, scikit-learn, and data visualization. Seeking a Data Science Internship to apply analytical skills and contribute to real-world AI solutions.
+    </p>
+</div>
+
+<div class="section">
+    <div class="section-title">INTERNSHIP EXPERIENCE</div>
+    <p><strong>Data Entry Intern, Majhi Vasundhara 5.0 (Government Project)</strong></p>
+    <ul>
+        <li>Maintained high-accuracy structured datasets and performed validation checks.</li>
+        <li>Supported reporting workflows and ensured audit-ready data processes.</li>
+    </ul>
+</div>
+
+<div class="section">
+    <div class="section-title">EDUCATION</div>
+    <p><strong>B.Tech in Artificial Intelligence & Data Science</strong></p>
+    <p>2023–2027</p>
+    <p><strong>Current CGPA: 8.06</strong></p>
+</div>
+
+<div class="section">
+    <div class="section-title">TECHNICAL SKILLS</div>
+    <ul>
+        <li><strong>Programming & Data:</strong> Python, SQL, Pandas, NumPy</li>
+        <li><strong>Data Analysis & Visualization:</strong> EDA, Matplotlib, Seaborn</li>
+        <li><strong>Tools:</strong> scikit-learn, Git, GitHub</li>
+        <li><strong>Machine Learning:</strong> Linear Regression, Logistic Regression, Decision Trees</li>
+        <li><strong>Data Structures & Algorithms:</strong> Arrays, Linked Lists, Recursion</li>
+        <li><strong>Core Concepts:</strong> Statistics, Data Cleaning, Analytical Thinking</li>
+    </ul>
+</div>
+
+<div class="section">
+    <div class="section-title">PROJECTS</div>
+
+    <p class="project-title">
+        <a href="https://github.com/TanishJ05/microloanapproval.git" target="_blank">
+            Micro Loan Approval — Data Science Project
+        </a>
+    </p>
+    <ul>
+        <li>Built ML classification system with EDA and feature engineering.</li>
+        <li>Improved eligibility prediction using performance evaluation.</li>
+    </ul>
+
+    <p class="project-title">
+        <a href="https://github.com/TanishJ05/AirportLandingSlotScheduler.git" target="_blank">
+            Airport Runway Landing Slot Scheduler
+        </a>
+    </p>
+    <ul>
+        <li>Designed aircraft landing optimization scheduler.</li>
+        <li>Applied constraint-based algorithmic reasoning.</li>
+    </ul>
+</div>
+
+</div>
+
+</body>
+</html>
