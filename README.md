@@ -16,7 +16,7 @@ I'm interested in software engineering, backend development, problem-solving, an
 
 ### Resume
 
-📄 [View My Resume (PDF)](./Resume)
+📄 [View My Resume (PDF)](./Resume.pdf)
 
 ### Connect With Me
 - **GitHub:** [TanishJ05](https://github.com/TanishJ05)
